@@ -1,0 +1,26 @@
+Items: {
+	HostileDummy: {
+		DisplayName: Hostile Dummy
+		Tooltip: ""
+	}
+
+	DummyStaff: {
+		DisplayName: Dummy Staff
+		Tooltip: ""
+	}
+
+	ConvenitentDummy: {
+		DisplayName: Convenitent Dummy
+		Tooltip: ""
+	}
+
+	ConvenientDummy: {
+		DisplayName: Convenient Dummy
+		Tooltip: ""
+	}
+}
+
+NPCs: {
+	HostileDummy_NPC.DisplayName: Hostile Dummy
+	ConvenientDummy_NPC.DisplayName: Convenient Dummy_ N P C
+}

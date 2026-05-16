@@ -1,0 +1,26 @@
+Items: {
+	HostileDummy: {
+		DisplayName: 敌对傀儡
+		Tooltip: 坏坏假人！
+	}
+
+	DummyStaff: {
+		DisplayName: 傀儡法杖
+		Tooltip: 切换坏假人有没有那么坏(
+	}
+
+	ConvenitentDummy: {
+		// DisplayName: Convenitent Dummy
+		// Tooltip: ""
+	}
+
+	ConvenientDummy: {
+		// DisplayName: Convenient Dummy
+		// Tooltip: ""
+	}
+}
+
+NPCs: {
+	HostileDummy_NPC.DisplayName: 敌对傀儡
+	// ConvenientDummy_NPC.DisplayName: Convenient Dummy_ N P C
+}
